@@ -7,7 +7,7 @@ candidate. This should still be close to optimal.
 I can save a hash set of tuples of corners to avoid counting squares more than once.
 '''
 
-from helpers import Grid
+from aoc_helpers import Grid
 
 map = Grid.from_filename("inputs/day3.txt")
 seen_squares = set()
