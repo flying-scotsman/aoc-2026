@@ -9,14 +9,23 @@ def instruction_length(barcode):
             return length
     raise ValueError(f"No instruction matches barcode {barcode!r}")
 
-with open("inputs/test/day4.txt") as f:
-    barcodes = [line.rstrip() for line in f]
+def part1():
+    with open("inputs/day4.txt") as f:
+        barcodes = [line.rstrip() for line in f]
 
-total_instructions = 0
+    total_instructions = 0
 
-for barcode in barcodes:
-    length = instruction_length(barcode)
-    print(f"Instruction length for {barcode}: {length}")
-    total_instructions += length
+    for barcode in barcodes:
+        length = instruction_length(barcode)
+        # print(f"Instruction length for {barcode}: {length}")
+        total_instructions += length
 
-print(f"{total_instructions = }")
+    print(f"{total_instructions = }")
+
+def part2():
+    with open("inputs/day4.txt") as f:
+        barcodes = [line.rstrip() for line in f]
+    barcode = "".join(barcodes)
+    print(f"Instruction length: {instruction_length(barcode)}")
+
+part2()
