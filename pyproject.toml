@@ -1,0 +1,19 @@
+[project]
+name = "aoc-2026"
+version = "0.1.0"
+description = "Advent of Code 2026 solutions"
+readme = "README.md"
+authors = [
+    { name = "Matthew Green", email = "matthew.green@posteo.de" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "aoc-helpers",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+aoc-helpers = { git = "https://github.com/flying-scotsman/aoc-2025.git", rev = "main" }

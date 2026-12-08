@@ -1,0 +1,19 @@
+version = 1
+revision = 5
+requires-python = ">=3.11"
+
+[[package]]
+name = "aoc-2026"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "aoc-helpers" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "aoc-helpers", git = "https://github.com/flying-scotsman/aoc-2025.git?rev=main" }]
+
+[[package]]
+name = "aoc-helpers"
+version = "0.1.0"
+source = { git = "https://github.com/flying-scotsman/aoc-2025.git?rev=main#f2f0b49a0fd8fd31a736f29e4661fbf837c85215" }
